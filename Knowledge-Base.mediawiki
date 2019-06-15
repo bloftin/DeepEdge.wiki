@@ -1,0 +1,5 @@
+
+<u>'''One-hot Vector'''<u>
+
+https://towardsdatascience.com/ml-intro-5-one-hot-encoding-cyclic-representations-normalization-6f6e2f4ec001
+
