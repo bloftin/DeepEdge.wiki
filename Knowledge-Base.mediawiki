@@ -3,3 +3,13 @@
 
 https://towardsdatascience.com/ml-intro-5-one-hot-encoding-cyclic-representations-normalization-6f6e2f4ec001
 
+<u>'''ResNets - Residual Networks'''<u>
+
+* Vanishing and exploding gradients are problems with very deep neural nets
+* Use what is called a Residual Block to skip connections connection an activation from one layer to another deeper layer
+
+https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f56035
+	
+[https://medium.com/@14prakash/understanding-and-implementing-architectures-of-resnet-and-resnext-for-state-of-the-art-image-cf51669e1624/ Medium Understanding ResNet]
+
+
