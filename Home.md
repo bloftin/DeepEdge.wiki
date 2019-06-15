@@ -1,4 +1,4 @@
 Welcome to the DeepEdge wiki!
 
-[[Knowledge Base]]
+[[Knowledge Base]] - Deep Learning Cheatsheet
 
