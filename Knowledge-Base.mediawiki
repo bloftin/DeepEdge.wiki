@@ -12,4 +12,9 @@ https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f560
 	
 [https://medium.com/@14prakash/understanding-and-implementing-architectures-of-resnet-and-resnext-for-state-of-the-art-image-cf51669e1624/ Medium Understanding ResNet]
 
+<u>'''Natural Language Processing'''<u>
+
+<u>'''Word Embedding'''<u>
+
+* Word Embedding is a way of representing words for NLP
 
