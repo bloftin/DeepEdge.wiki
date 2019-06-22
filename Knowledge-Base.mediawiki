@@ -25,3 +25,10 @@ https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f560
 ** [https://www.coursera.org/learn/nlp-sequence-models/lecture/6Oq70/word-representation Coursera Video - Featurized Representation]
 ** [https://blog.acolyer.org/2016/04/21/the-amazing-power-of-word-vectors/ Introduction]
 
+<u>'''Skip-grams'''<u>
+
+* [https://www.coursera.org/learn/nlp-sequence-models/lecture/8CZiw/word2vec Coursera Video - Skip-grams]
+
+<u>'''word2vec'''<u>
+
+* [https://www.coursera.org/learn/nlp-sequence-models/lecture/8CZiw/word2vec Coursera Video - word2vec]
