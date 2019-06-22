@@ -1,3 +1,8 @@
+<u>'''Softmax Regression'''<u>
+
+* Generalization of logistic regression for multiple classification (predict cat, dog, lizard, mouse, ...)
+
+* [https://www.coursera.org/lecture/deep-neural-network/softmax-regression-HRy7y Coursera Video - Softmax]
 
 <u>'''One-hot Vector'''<u>
 
