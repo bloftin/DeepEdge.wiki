@@ -25,6 +25,8 @@
 
 <u>'''word2vec'''<u>
 
+* [https://arxiv.org/pdf/1301.3781.pdf Mikolov Orginal Paper ]
+* [https://github.com/tmikolov/word2vec Mikolov C Code implementation]
 * <u>'''Skip-grams'''<u>
 ** [https://www.coursera.org/learn/nlp-sequence-models/lecture/8CZiw/word2vec Coursera Video - Skip-grams]
 
