@@ -17,4 +17,5 @@ https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f560
 <u>'''Word Embedding'''<u>
 
 * Word Embedding is a way of representing words for NLP
+** [https://www.coursera.org/learn/nlp-sequence-models/lecture/6Oq70/word-representation Coursera Video - Featurized Representation]
 
