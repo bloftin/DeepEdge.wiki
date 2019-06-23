@@ -36,6 +36,7 @@
 
 <u>'''Debiasing word embeddings'''<u>
 *[https://www.coursera.org/learn/nlp-sequence-models/lecture/zHASj/debiasing-word-embeddings Coursera Video - Debiasing word embeddings]
+*[https://arxiv.org/abs/1607.06520 Bias reduction algorithm - Boliukbasi et al., 2016]
 
 <u>'''Applications using Word Embeddings'''<u>
 * Sentiment Classification
