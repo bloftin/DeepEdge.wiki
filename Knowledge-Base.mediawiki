@@ -34,6 +34,9 @@
 * <u>'''GloVe - Global Vectors for Word Representation'''<u>
 **[https://www.coursera.org/learn/nlp-sequence-models/lecture/IxDTG/glove-word-vectors Coursera Video - GloVe]
 
+<u>'''Debiasing word embeddings'''<u>
+*[https://www.coursera.org/learn/nlp-sequence-models/lecture/zHASj/debiasing-word-embeddings Coursera Video - Debiasing word embeddings]
+
 <u>'''Applications using Word Embeddings'''<u>
 * Sentiment Classification
 ** [https://www.coursera.org/learn/nlp-sequence-models/lecture/Jxuhl/sentiment-classification Coursera Video - Sentiment Classification]
