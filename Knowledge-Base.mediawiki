@@ -34,3 +34,6 @@
 * <u>'''GloVe - Global Vectors for Word Representation'''<u>
 **[https://www.coursera.org/learn/nlp-sequence-models/lecture/IxDTG/glove-word-vectors Coursera Video - GloVe]
 
+<u>'''Applications using Word Embeddings'''<u>
+* Sentiment Classification
+** [https://www.coursera.org/learn/nlp-sequence-models/lecture/Jxuhl/sentiment-classification Coursera Video - Sentiment Classification]
