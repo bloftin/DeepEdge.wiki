@@ -31,4 +31,6 @@
 ** [https://www.coursera.org/learn/nlp-sequence-models/lecture/8CZiw/word2vec Coursera Video - Skip-grams]
 * <u>'''Negative Sampling'''<u>
 **[https://www.coursera.org/learn/nlp-sequence-models/lecture/Iwx0e/negative-sampling Coursera Video - Negative Sampling]
+* <u>'''GloVe - Global Vectors for Word Representation'''<u>
+**[https://www.coursera.org/learn/nlp-sequence-models/lecture/IxDTG/glove-word-vectors Coursera Video - GloVe]
 
