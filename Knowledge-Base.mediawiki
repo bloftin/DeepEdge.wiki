@@ -45,5 +45,4 @@
 
 <u>'''Sequence to Sequence Models'''<u>
 * [https://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf  Sutskever Paper - Sequence to Sequence Learning with Neural Networks]
-* [https://arxiv.org/abs/1406.1078 Cho Paper - Learning Phrase Representations using RNN Encoder–Decoder
-for Statistical Machine Translation]
+* [https://arxiv.org/abs/1406.1078 Cho Paper - Learning Phrase Representations using RNN...]
